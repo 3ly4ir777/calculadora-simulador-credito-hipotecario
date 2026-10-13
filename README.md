@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏦 Mortgage Credit Simulator • Full-Stack Monorepo
 
-## Getting Started
+Plataforma digital diseñado para el cálculo, simulación y proyección de créditos hipotecarios interactivos, unificando la interfaz de usuario y el motor de procesamiento lógico en una arquitectura desacoplada.
 
-First, run the development server:
+## 📁 Estructura del Monorepo
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+```text
+├── frontend/          # Aplicación cliente construida con Next.js (App Router) 🚀
+└── backend/           # API REST y motor de cálculo financiero con Node.js ⚙️
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Stack Tecnológico
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Frontend:** Next.js + Tailwind CSS + TypeScript.
+- **Backend:** Node.js + Express / Fastify (TypeScript).
+- **Licencia:** AGPL-3.0 (Copyleft Activo).
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Inicializar el Backend
+```bash
+cd backend
+npm install
+npm run dev
+```
 
-## Learn More
+### Inicializar el Frontend
+```bash
+cd ../frontend
+npm install
+npm run dev
+```
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Proyecto bajo la licencia AGPLv3 💓🐧
